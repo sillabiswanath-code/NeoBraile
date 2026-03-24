@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neo Braille</string>
+    <string name="accessibility_service_description">Neo Braille acts as a smart voice and accessibility assistant to guide visually impaired users.</string>
+</resources>

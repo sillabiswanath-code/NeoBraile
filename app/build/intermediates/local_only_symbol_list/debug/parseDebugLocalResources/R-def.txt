@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+id btnSave
+id btnSettings
+id btnTrigger
+id etEmail
+id etName
+id etPhone
+layout activity_main
+string accessibility_service_description
+string app_name
+style Theme.NeoBraille
+xml accessibility_service_config
